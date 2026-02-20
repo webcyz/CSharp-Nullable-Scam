@@ -10,3 +10,7 @@ This design destroyed grammatical consistency, repeated the historical mistakes 
 Anders Hejlsberg pursued rigor and simplicity his entire life, yet was forced to accept a garbage design that violated his own design philosophy, roasted over the fire by Microsoft’s compatibility baggage and short-sighted decisions, in unbearable agony.
  
 So-called C# null safety is nothing but opportunism and self-deception, worthless beyond propaganda.
+
+
+
+Does Mr. Hejlsberg’s  ?  represent that he does not trust the world, or that he no longer trusts his own life’s work?
