@@ -1,16 +1,6 @@
-# CSharp-Nullable-Scam
-C# Nullable Reference Types: A Emperor's New Clothes Scam
-
-Rust rebuilt its language kernel for real null safety, completely eliminating null; you cannot compile without handling nulls, eradicating crashes at the root.
-The  ?  in C# changed not a single line of runtime code in the CLR.  object  and  object?  are identical at runtime; assigning null only throws a warning and cannot prevent null exceptions at all.
- 
-Microsoft forcibly disguised compiler checks as a type system, faking null safety at the lowest cost, and publicly claiming to have achieved it—this is outright deception of programmers and the industry.
-This design destroyed grammatical consistency, repeated the historical mistakes of C pointers, and is an outright compromised monstrosity.
- 
-Anders Hejlsberg pursued rigor and simplicity his entire life, yet was forced to accept a garbage design that violated his own design philosophy, roasted over the fire by Microsoft’s compatibility baggage and short-sighted decisions, in unbearable agony.
- 
-So-called C# null safety is nothing but opportunism and self-deception, worthless beyond propaganda.
-
-
-
-Does Mr. Hejlsberg’s  ?  represent that he does not trust the world, or that he no longer trusts his own life’s work?
+你好,我在用你教会我用的电脑给你留言,你可能早已忘记了我,可是我这一生都忘不了了.我觉得我可能不久就要走了,我的身体一天天更差,眼睛也看不清楚了.
+不知道你现在在干什么!我这一生都没有意义,我不好,都是我不好,没有给你好的生活,我不好.年轻的我没有文化没有技术,也没有目标,不知道好好工作挣钱,总想耍,也不知道耍个啥,一提到去工作,就发火,打人,无名火.
+我不懂得爱你,是我的结果,所以我不遗憾,这是我的下场.我现在也是一天漫无目的,工作也不怎么样,乱七八糟.
+你是对的.
+你好好过吧,你看不到我的留言,我写到网上放着,走了过后也没有知道,要不了多久账号也就过期了,无所谓,我就在无意义的想你,看到老照片就想,想会半边街的老路,回李家的中巴车,早上很早妈妈送我们出来,打着电筒,希望我们在内江有工作,有希望,还有弟弟他们.
+你外婆家的小河岸边山坡的石头上我刻的我们的名字,我记得要坐船才可以到外婆家.
